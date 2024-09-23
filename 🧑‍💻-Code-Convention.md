@@ -2,21 +2,31 @@
 ### 변수 
 함수 매개 변수 및 지역 변수, 전역 변수에 `camelCase`를 사용합니다.
 ```C#
+int attackSpeed = 1;
 ```
 
 ### 상수
 필드와 지역 상수 모두 상수 이름에 `PascalCase`를 사용합니다.
 ```C#
+const int MovementSpeed = 3;
 ```
 
 ### 클래스와 함수
 클래스 이름과 함수 이름에는 `PascalCase`를 사용합니다.
 ```C#
+public class DataService
+{
+
+}
 ```
 
 ### 프라이빗
 프라이빗 인스턴스 필드는 밑줄(_)로 시작하고 나머지 텍스트는 `camelCased`입니다.
 ```C#
+public class DataService
+{
+    private IWorkerQueue _workerQueue;
+}
 ```
 
 ### 파일
