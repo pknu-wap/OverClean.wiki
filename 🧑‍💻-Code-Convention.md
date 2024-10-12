@@ -60,7 +60,7 @@ if(index > 0)
 ```
 <br><br>
 ## Spacing Convention
-### 콜론 세미콜론
+### 콜론 & 세미콜론
 여백 없이 붙여 작성합니다.
 ```C#
 switch(true){
